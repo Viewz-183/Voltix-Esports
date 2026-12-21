@@ -215,3 +215,13 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var
     flex-basis: 105px;
   }
 }
+/* FIX FORTNITE ROSTER NAME WRAPPING */
+.roster-card .card-bottom strong {
+  white-space: nowrap;
+  font-size: clamp(12px, 1.2vw, 16px);
+  letter-spacing: -0.5px;
+}
+
+.roster-card .card-bottom {
+  min-width: 0;
+}
