@@ -13,7 +13,7 @@ const fortnitePlayers = [
 
 const contentCreators = [
   { name: "VLTX RYZE", role: "Content Creator", image: "voltix-emblem.webp" },
-  { name: "VLTX MAX", role: "Content Creator", image: "voltix-emblem.webp" }
+  { name: "VLTX MAX", role: "Content Creator", image: "max-x4.jpg" }
 ];
 
 const partners = [
