@@ -3,11 +3,11 @@ const DISCORD_INVITE = "https://discord.gg/YOUR-INVITE";
 const PARTNERSHIP_EMAIL = "partnerships@voltixesports.com";
 
 const fortnitePlayers = [
-  { name: "VLTX GABE", role: "Fortnite Player", image: ""voltix.PNG"" },
-  { name: "VLTX RAMEN", role: "Fortnite Player", image: ""voltix.PNG"" },
-  { name: "VLTX MAX", role: "Fortnite Player", image: ""voltix.PNG"" },
-  { name: "VLTX LAW", role: "Fortnite Player", image: ""voltix.PNG"" },
-  { name: "VLTX VIN JFK", role: "Fortnite Player", image: "voltix.PNG" }
+  { name: "VLTX GABE", role: "Fortnite Player", image: "voltix-emblem.webp" },
+  { name: "VLTX RAMEN", role: "Fortnite Player", image: "voltix-emblem.webp" },
+  { name: "VLTX MAX", role: "Fortnite Player", image: "voltix-emblem.webp" },
+  { name: "VLTX LAW", role: "Fortnite Player", image: "voltix-emblem.webp" },
+  { name: "VLTX VIN JFK", role: "Fortnite Player", image: "voltix-emblem.webp" }
 ];
 
 const contentCreators = [
