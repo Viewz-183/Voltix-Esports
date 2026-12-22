@@ -277,12 +277,8 @@ a{color:inherit;text-decoration:none}
 }
 
 .partners-section{
-  display:block;
-  width:100%;
-  max-width:100%;
-  background:#170e20;
-  color:#fff;
-  padding:90px 4%;
+  display:block;width:100%;max-width:100%;
+  background:#170e20;color:#fff;padding:90px 4%
 }
 .partner-head{
   display:flex;align-items:end;justify-content:space-between;margin-bottom:40px
@@ -292,9 +288,7 @@ a{color:inherit;text-decoration:none}
 .partner-head h2 em{font-style:normal;color:var(--violet)}
 .partner-head>p{color:#c3b5cb}
 .partner-board{
-  display:block;
-  width:100%;
-  max-width:100%;
+  display:block;width:100%;max-width:100%;
   background:#100b16;color:#fff;padding:22px;border:1px solid #382447
 }
 .partner-intro{
@@ -396,13 +390,9 @@ a{color:inherit;text-decoration:none}
 
 /* SPONSOR BOXES */
 .sponsor-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  margin:20px 0;
-  border-top:1px solid #392b45;
-  border-bottom:1px solid #392b45;
-  background:#100b16;
-  width:100%;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  margin:20px 0;border-top:1px solid #392b45;
+  border-bottom:1px solid #392b45;background:#100b16;width:100%
 }
 .sponsor-card{
   min-height:155px;display:flex;flex-direction:column;align-items:center;
@@ -418,12 +408,7 @@ a{color:inherit;text-decoration:none}
   width:43px;height:43px;border:1px dashed #76538d;border-radius:50%;
   display:grid;place-items:center;color:var(--violet);font:900 19px var(--display)
 }
-.sponsor-icon img{
-  width:72%;
-  height:72%;
-  object-fit:contain;
-  display:block;
-}
+.sponsor-icon img{width:72%;height:72%;object-fit:contain;display:block}
 .sponsor-card h3{
   font:900 13px var(--display);color:var(--violet);
   margin:3px 0 0;text-align:center
@@ -554,51 +539,75 @@ a{color:inherit;text-decoration:none}
   white-space:nowrap;
   font-size:clamp(12px,1.2vw,16px);
   letter-spacing:-0.5px;
+  overflow:hidden;
+  text-overflow:ellipsis;
 }
+.roster-card .card-bottom{min-width:0}
 
-.roster-card .card-bottom{
-  min-width:0;
-}
-
-/* KEEP ALL MAIN SECTIONS IN VERTICAL ORDER */
+/* FORCE MAIN PAGE SECTIONS TO STACK VERTICALLY */
 main{
-  display:block;
+  display:flex;
+  flex-direction:column;
   width:100%;
+  max-width:100%;
+  align-items:stretch;
 }
 
 main > section{
+  display:block;
+  flex:0 0 auto;
   width:100%;
   max-width:100%;
   position:relative;
+  float:none;
 }
 
-/* ENSURE SPONSORS USE FULL WIDTH */
-.partners-section{
-  display:block;
-  width:100%;
-}
-
-/* PRESERVE ABOUT TWO-COLUMN LAYOUT */
+/* ABOUT SECTION */
 .about-section{
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   gap:10%;
   align-items:center;
+  width:100%;
+  float:none;
 }
 
-/* PRESERVE GET INVOLVED LAYOUT */
+/* GET INVOLVED SECTION */
 .join-section{
   display:flex;
+  flex-direction:row;
   align-items:center;
   justify-content:space-between;
   width:100%;
+  float:none;
+  clear:both;
 }
 
-/* SPONSOR GRID */
+/* SPONSORS */
+.partners-section{
+  display:block;
+  width:100%;
+  max-width:100%;
+  float:none;
+}
 .sponsor-grid{
   width:100%;
   box-sizing:border-box;
 }
+
+/* MOBILE LAYOUT */
+@media(max-width:650px){
+  .about-section{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .join-section{
+    display:block;
+  }
+}
+
 
 }
 .roster-card .card-bottom{min-width:0}
