@@ -15,7 +15,7 @@ const fortnitePlayers = [
 
 // RAINBOW SIX SIEGE ROSTER
 const siegePlayers = [
-  { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
+  { name: "VLTX Viewz", role: "Siege Manager", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
