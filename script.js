@@ -19,6 +19,7 @@ const siegePlayers = [
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
+  { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" },
   { name: "COMING SOON", role: "Siege Player", image: "voltix-emblem.webp" }
 ];
 
