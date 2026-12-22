@@ -11,6 +11,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .sponsor-icon img {
+      width: 72%;
+      height: 72%;
+      object-fit: contain;
+      display: block;
+    }
+  </style>
 </head>
 <body>
 
@@ -154,7 +163,6 @@
 
       <div class="team-cards">
 
-        <!-- FORTNITE -->
         <article class="team-card team-fn">
           <div class="team-card-top">
             <span>DIVISION / 001</span>
@@ -175,7 +183,6 @@
           </div>
         </article>
 
-        <!-- RAINBOW SIX SIEGE -->
         <article class="team-card team-fn">
           <div class="team-card-top">
             <span>DIVISION / 002</span>
@@ -196,7 +203,6 @@
           </div>
         </article>
 
-        <!-- CONTENT CREATORS -->
         <article class="team-card team-creator">
           <div class="team-card-top">
             <span>DIVISION / 003</span>
@@ -237,10 +243,8 @@
         <span class="roster-status"><i></i> ROSTER SPOTS AVAILABLE</span>
       </div>
 
-      <!-- FORTNITE ROSTER -->
       <div class="roster-grid" id="fortnite-roster"></div>
 
-      <!-- RAINBOW SIX SIEGE ROSTER -->
       <div class="creator-heading" id="siege">
         <div>
           <span class="kicker">VTX / R6</span>
@@ -251,7 +255,6 @@
 
       <div class="roster-grid" id="siege-roster"></div>
 
-      <!-- CONTENT CREATORS -->
       <div class="creator-heading" id="creators">
         <div>
           <span class="kicker">VTX / MEDIA</span>
@@ -346,10 +349,15 @@
 
         <div class="sponsor-grid">
 
+          <!-- DUBBY -->
           <div class="sponsor-card">
             <span>01</span>
-            <div class="sponsor-icon">V</div>
-            <h3>COMING SOON</h3>
+            <a href="https://www.dubby.gg/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dubby">
+              <div class="sponsor-icon">
+                <img src="./dubby.png" alt="Dubby logo">
+              </div>
+            </a>
+            <h3>DUBBY</h3>
             <p>OFFICIAL SPONSOR</p>
           </div>
 
@@ -368,7 +376,7 @@
           </div>
 
           <div class="sponsor-card">
-            <span>05</span>
+            <span>04</span>
             <div class="sponsor-icon">V</div>
             <h3>COMING SOON</h3>
             <p>OFFICIAL SPONSOR</p>
@@ -442,4 +450,5 @@
   <script src="script.js"></script>
 </body>
 </html>
+
 
