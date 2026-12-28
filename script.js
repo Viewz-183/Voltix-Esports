@@ -9,7 +9,7 @@ const fortnitePlayers = [
   { name: "VLTX GABE", role: "Fortnite Player", image: "voltix-emblem.webp" },
   { name: "VLTX RAMEN", role: "Fortnite Player", image: "voltix-emblem.webp" },
   { name: "VLTX REYLI", role: "Fortnite Player", image: "voltix-emblem.webp" },
-  { name: "VLTX LAW", role: "Fortnite Player", image: "voltix-emblem.webp" },
+  { name: "N/A", role: "Fortnite Player", image: "voltix-emblem.webp" },
   { name: "VLTX VIN JFK", role: "Fortnite Player", image: "voltix-emblem.webp" }
 ];
 
